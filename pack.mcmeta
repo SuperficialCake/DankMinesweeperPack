@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "A resource pack to make the minesweeper minigame similar to the look of minesweeper",
+    "pack_format": 34,
+    "supported_formats": [
+      34,
+      75
+    ]
+  }
+}
